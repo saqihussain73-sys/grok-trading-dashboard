@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "research_only",
-  "updated_at": "2026-12-17T01:45:59.785893+00:00",
+  "updated_at": "2026-12-18T00:29:35.503968+00:00",
   "source": "public_stooq_and_coingecko",
   "markets": {
     "stocks": {
@@ -11,9 +11,9 @@
     },
     "crypto": {
       "symbol": "BTC",
-      "price": 45221.0,
+      "price": 45223.0,
       "currency": "USD",
-      "as_of": "2026-12-17T01:45:32+00:00",
+      "as_of": "2026-12-18T00:28:42+00:00",
       "source": "CoinGecko public API",
       "status": "available",
       "disclaimer": "Indicative quote; not executable and may be delayed"
